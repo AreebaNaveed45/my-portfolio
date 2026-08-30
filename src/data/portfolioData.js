@@ -105,7 +105,7 @@ export const skillGroups = [
   {
     title: 'Core & Tooling',
     skills: [
-      { name: 'C++ / OOP', level: 80 },
+      { name: 'AI-Native Development (Cursor / Copilot)', level: 85 },
       { name: 'Git / GitHub', level: 88 },
       { name: 'VS Code', level: 90 },
       { name: 'Android Studio', level: 88 },

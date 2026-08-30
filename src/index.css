@@ -41,7 +41,7 @@
   }
 
   .card {
-    @apply bg-night-card border border-night-border rounded-2xl;
+    @apply bg-night-card border border-night-border rounded-2xl transition-all duration-300 hover:border-accent-cyan/50;
   }
 
   .btn-primary {
